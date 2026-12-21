@@ -43,7 +43,7 @@ Short URL: https://git.io/secres
 - Useful Web Tools by @h43z: https://h.43z.one/
 - Explain Shell Commands: https://explainshell.com/
 - Online Regex Tester & Debugger: https://regex101.com/
--  HackerMe (external website security scanner): https://hackerme.ai/
+- HackerMe (external website security scanner): https://hackerme.ai/
 
 ### Reading
 
